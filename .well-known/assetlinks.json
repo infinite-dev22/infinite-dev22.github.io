@@ -6,7 +6,7 @@
     ],
     "target": {
       "namespace": "android_app",
-      "package_name": "io.nomard.spend_up",
+      "package_name": "io.nomard.canopy",
       "sha256_cert_fingerprints": [
         "F6:7F:81:78:96:E9:A3:6A:92:57:5B:4D:A8:26:8F:39:12:74:55:BD:AC:50:49:9D:56:CC:52:66:F6:AD:1B:8F",
         "EA:56:DC:79:AE:8F:FA:23:02:54:8F:32:A2:5D:AF:A4:1E:20:60:E0:BF:63:FF:81:E1:A1:65:A1:30:7A:4A:24"
