@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Canopy</title>
+  <style>
+    :root {
+      --bg: #131C19;
+      --surface: #1B2723;
+      --text: #F5F4EE;
+      --muted: #A9B8B2;
+      --accent: #93DB82;
+      --accent-dark: #2D8A5E;
+      --border: #263630;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    main {
+      max-width: 720px;
+      width: 100%;
+      margin: auto;
+      padding: 48px 24px;
+    }
+    .logo {
+      width: 64px;
+      height: 64px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 2.25rem;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+    p {
+      color: var(--muted);
+      margin-bottom: 18px;
+      font-size: 1.05rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin: 28px 0;
+    }
+    .card h2 {
+      font-size: 1rem;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 24px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    a:hover { text-decoration: underline; }
+    footer {
+      max-width: 720px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <svg class="logo" viewBox="0 0 108 108" xmlns="http://www.w3.org/2000/svg" aria-label="Canopy logo">
+      <path fill="#93DB82" d="M 24,54 C 31,37 44,28 54,28 C 64,28 77,37 84,54 L 74,54 C 68,43 60,38 54,38 C 48,38 40,43 34,54 Z" />
+      <path fill="#2D8A5E" d="M 52,29 C 60,29 70,35 79,48 C 81,51 82.5,53 84,54 L 72,54 C 66,46 59,40 49,38 C 44,37 40,39 36,42 C 41,34 46,29 52,29 Z" />
+      <path fill="#93DB82" d="M 32,71 C 38,57 47,49 54,49 C 61,49 70,57 76,71 L 66,71 C 62,62 58,58 54,58 C 50,58 46,62 42,71 Z" />
+      <path fill="#2D8A5E" d="M 53,49.5 C 59,49.5 67,54 73,65 C 74.5,67.5 75.5,69.5 76,71 L 65,71 C 61,63 56,59 50,58 C 46,57.5 43,59 40,62 C 44,55 48,49.5 53,49.5 Z" />
+    </svg>
+
+    <h1>Canopy</h1>
+    <p>Canopy is a mobile application designed to help users organize personal information, track progress, and receive timely notifications in a calm, minimalist workspace.</p>
+
+    <div class="card">
+      <h2>Google Drive Backup</h2>
+      <p style="margin-bottom: 0;">Canopy uses your Google account solely to back up and restore your app data in Google Drive when you enable backup. We do not sell your data or access unrelated Drive files.</p>
+    </div>
+
+    <div class="links">
+      <a href="/privacy.html">Privacy Policy</a>
+      <a href="/terms.html">Terms of Service</a>
+      <a href="mailto:your-email@example.com">Contact Support</a>
+    </div>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 Canopy</span>
+    <span>
+      <a href="/privacy.html">Privacy</a> &middot;
+      <a href="/terms.html">Terms</a>
+    </span>
+  </footer>
+</body>
+</html>
